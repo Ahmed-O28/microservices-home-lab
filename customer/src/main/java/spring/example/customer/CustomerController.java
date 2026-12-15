@@ -13,7 +13,7 @@ public class CustomerController{
         this.service=service;
     }
     @PostMapping("/add")
-    public void register(@RequestBody Customer customerRequest){
+    public void register(@RequestBody Customer customerRequest) throws Exception {
         log.info("new customer registration {}",customerRequest);
         service.registerCustomer(customerRequest);
     }

@@ -1,0 +1,6 @@
+two microservices are running
+customer is running at 8080
+fraud is running at 8082
+
+the communication existing between them
+(to check whether the customer is valid or he is a fraudster)
