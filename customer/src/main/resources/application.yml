@@ -3,4 +3,23 @@ server:
 
 spring:
   application:
-    name:customer
+    name: customer
+
+  datasource:
+    username: ahmed
+    url: jdbc:postgresql://localhost:5432/customer
+    password: '20062807'
+
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+      logging:
+        level:
+          org.hibernate.SQL: DEBUG
+          org.hibernate.orm.boot: DEBUG
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
