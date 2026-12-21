@@ -36,7 +36,7 @@ public class CustomerService
         //todo :check if fraudster :completed
         //use restClient() to get use uri,then retrieve then what the body should look like
         FraudCheckResponse ch=restClient.post()
-                .uri("http://localhost:8082/api/fraud-check/{id}",customer.getId())
+                .uri("http://FRAUD/api/fraud-check/{id}",customer.getId()) //FRAUD-eureka has info about the FRAUD (we just mention FRAUD which maps to where it is running eg:8082)
                 .retrieve()
                 .body(FraudCheckResponse.class);
         if(ch.isFraudster()){
