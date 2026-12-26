@@ -19,3 +19,15 @@ location of the service from eureka server
 communation established(refer eureka_server.png)
 
 add the spring.cloud-version dependency in pom.xml
+
+
+//load-balancing algo's(refer .load-balancing-algo.img)
+
+round-robin
+least-connections
+least-time
+hashing and ip hash
+
+//rabbit mq is a message queue
+consist of a queue and stores full of messages
+that can be retrieved by notification service
